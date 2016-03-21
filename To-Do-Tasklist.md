@@ -6,3 +6,5 @@
 - [ ] create a graph for visualising routing
 - [ ] create better documentation for which style-solution to adopt/how to use css-modules
 - [ ] move browserstack logo into separate folder? maybe when adding more images for readme
+- [ ] minimize use of custom css
+- [ ] document most important mixins
