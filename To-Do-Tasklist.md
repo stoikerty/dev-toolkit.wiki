@@ -8,3 +8,5 @@
 - [ ] move browserstack logo into separate folder? maybe when adding more images for readme
 - [ ] minimize use of custom css
 - [ ] document most important mixins
+
+- [] add info about source sans pro, font-awesome and FT polyfill
