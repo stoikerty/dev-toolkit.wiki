@@ -9,4 +9,6 @@
 - [ ] minimize use of custom css
 - [ ] document most important mixins
 
-- [] add info about source sans pro, font-awesome and FT polyfill
+---
+
+- [ ] add info about source sans pro, font-awesome and FT polyfill
