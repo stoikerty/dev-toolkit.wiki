@@ -2,7 +2,7 @@
 First, let's install and link the `dev-toolkit`.
 - git clone [**`dev-toolkit`**](https://github.com/stoikerty/dev-toolkit) repo into a folder (example: `repos/local_modules/dev-toolkit`)
 - run `npm install` inside the folder to install all the dependencies
-- now link the toolkit using `npm link`
+- now link the toolkit using just `npm link`
 
 Second, we need to link the toolkit to `dev-toolkit-starter`.
 - git clone [**`dev-toolkit-starter`**](https://github.com/stoikerty/dev-toolkit-starter) into a different folder (example: `repos/dev-toolkit-starter`)
