@@ -11,7 +11,7 @@ Second, we need to link the toolkit to `dev-toolkit-starter`.
 - now link the toolkit using `npm link dev-toolkit`
 
 ### Development
-This is very much an iteration phase, you'll encounter mystical errors that you'll have to fix. Good luck!
+This is very much an iteration phase, you'll encounter mystical errors that you'll have to fix, caching problems and whatnot. Good luck!
 - inside the `dev-toolkit` folder, run `npm run watch` to convert all ES2015+ files into ES5
 - then, run `npm run dev` inside `dev-toolkit-starter` to simulate running the toolkit on an example project
 - make any changes to `dev-toolkit` and confirm everything is working correctly by re-running `npm run dev`
