@@ -8,4 +8,5 @@
 - [ ] add `dev-toolkit --init --inline` functionality for installing `dev-toolkit`-dependency into generated app
 - [ ] add dynamic pages compatibility
 - [ ] add `dev-toolkit --help` command-line list of options
+- [ ] provide installation process via `--save-dev`, similar to [sagui](https://github.com/saguijs/sagui)
 
