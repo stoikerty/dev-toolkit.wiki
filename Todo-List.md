@@ -1,0 +1,3 @@
+- [ ] configure port
+- [ ] print gzipped bundle size
+- [ ] include `fetch` & `Promise` polyfills? / use `polyfill.io`
