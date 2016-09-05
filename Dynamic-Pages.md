@@ -1,1 +1,1 @@
-*coming soon*
+*coming soon*, see: https://github.com/stoikerty/dynamic-pages
