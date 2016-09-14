@@ -13,4 +13,4 @@
 - [ ] provide installation process via `--save-dev`, similar to [sagui](https://github.com/saguijs/sagui)
 - [ ] add `dev-toolkit --init --inline` functionality for installing `dev-toolkit`-dependency into generated app
 
-- mention Server-rendering tricks from https://github.com/ReactTraining/react-router/blob/master/docs/guides/ServerRendering.md
+- mention Server-rendering tricks from https://github.com/ReactTraining/react-router/blob/master/docs/guides/ServerRendering.md and from https://github.com/reactjs/redux/blob/master/docs/recipes/ServerRendering.md
